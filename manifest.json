@@ -1,0 +1,33 @@
+{
+  "session_id": "session_20260130_170430",
+  "created_at": "2026-01-30T17:04:30.268792+00:00",
+  "steps": [
+    {
+      "name": "Step 1: Extract from Figma",
+      "status": "done",
+      "at": "2026-01-30T17:04:30.268792+00:00"
+    },
+    {
+      "name": "Step 2: Export Ground Truth",
+      "status": "done",
+      "at": "2026-01-30T17:04:47.160250+00:00"
+    },
+    {
+      "name": "Step 7: Deploy & Push",
+      "status": "done",
+      "at": "2026-01-30T17:12:17.065386+00:00"
+    }
+  ],
+  "artifacts": {
+    "figma_file_key": "96DCv4npJucpXV4leTmPZp",
+    "figma_file_key_at": "2026-01-30T17:04:47.120988+00:00",
+    "preview_url": "https://ta-01kg7y189bkew9pq1d253z3h15-5173.wo-rhhn82i3q1lm5eh5ew4vn0dzh.w.modal.host",
+    "preview_url_at": "2026-01-30T17:09:00.352898+00:00",
+    "dist_path": "dist/",
+    "dist_path_at": "2026-01-30T17:12:17.105279+00:00",
+    "github_repo": "https://github.com/metaphi-agent/figma-eval-65829f23-19f2-4c9a-9dc9-9be934780ffc-claude_code",
+    "github_repo_at": "2026-01-30T17:12:17.144423+00:00"
+  },
+  "notes": [],
+  "updated_at": "2026-01-30T17:12:17.144423+00:00"
+}

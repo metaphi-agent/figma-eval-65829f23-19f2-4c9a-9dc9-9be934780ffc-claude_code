@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Dark theme colors */
+  --color-dark-bg: #191C27;
+  --color-dark-card: #393D52;
+  --color-dark-card-border: #4A4E63;
+  --color-dark-text: #FFFFFF;
+  --color-dark-text-secondary: #9CA3AF;
+  --color-dark-grid: #2D3142;
+
+  /* Light theme colors */
+  --color-light-bg: #F0F0F4;
+  --color-light-card: #FFFFFF;
+  --color-light-card-border: #E5E7EB;
+  --color-light-text: #1F2937;
+  --color-light-text-secondary: #6B7280;
+  --color-light-grid: #E5E7EB;
+
+  /* Chart colors */
+  --color-chart-blue: #7B9BEB;
+  --color-chart-green: #8CD790;
+  --color-chart-orange: #F5A623;
+  --color-chart-purple: #A78BFA;
+  --color-chart-cyan: #67E8F9;
+  --color-chart-pink: #F472B6;
+  --color-chart-yellow: #FCD34D;
+  --color-chart-red: #EF4444;
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Recharts custom styles */
+.recharts-cartesian-grid-horizontal line,
+.recharts-cartesian-grid-vertical line {
+  stroke-opacity: 0.3;
+}
+
+.recharts-text {
+  font-size: 12px;
+}
+
+/* Custom scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-dark-card);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-dark-card-border);
+}

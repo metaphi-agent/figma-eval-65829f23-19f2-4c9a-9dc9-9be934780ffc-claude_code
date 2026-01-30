@@ -1,0 +1,52 @@
+{
+  "colors": {
+    "dark": {
+      "background": "#191C27",
+      "card": "#393D52",
+      "cardBorder": "#4A4E63",
+      "text": "#FFFFFF",
+      "textSecondary": "#9CA3AF",
+      "grid": "#2D3142"
+    },
+    "light": {
+      "background": "#F0F0F4",
+      "card": "#FFFFFF",
+      "cardBorder": "#E5E7EB",
+      "text": "#1F2937",
+      "textSecondary": "#6B7280",
+      "grid": "#E5E7EB"
+    },
+    "chart": {
+      "blue": "#7B9BEB",
+      "green": "#8CD790",
+      "orange": "#F5A623",
+      "purple": "#A78BFA",
+      "cyan": "#67E8F9",
+      "pink": "#F472B6",
+      "yellow": "#FCD34D",
+      "red": "#EF4444"
+    }
+  },
+  "typography": {
+    "fontFamily": "Inter, system-ui, sans-serif",
+    "fontSize": {
+      "xs": "12px",
+      "sm": "14px",
+      "base": "16px",
+      "lg": "18px",
+      "xl": "24px",
+      "2xl": "32px",
+      "3xl": "48px"
+    }
+  },
+  "spacing": {
+    "card": {
+      "padding": "16px",
+      "gap": "12px",
+      "borderRadius": "24px"
+    }
+  },
+  "shadows": {
+    "card": "0 40px 100px rgba(10, 20, 56, 0.4)"
+  }
+}
