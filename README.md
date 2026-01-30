@@ -1,86 +1,58 @@
 # Charts Dashboard
 
-A production-ready React dashboard showcasing various chart types including Bar, Line, Area, Pie/Donut, Radar, and Scatter charts. Built from Figma designs using modern web technologies.
+A comprehensive data visualization dashboard built with React, TypeScript, and Recharts.
 
-## 🚀 Features
+## Features
 
-- **Multiple Chart Types**: Bar, Line, Area, Pie/Donut, Radar, and Scatter charts
-- **Responsive Design**: Fully responsive grid layout that adapts to different screen sizes
-- **Dark Theme**: Professional dark theme with beautiful shadows and gradients
-- **Interactive Charts**: Built with Recharts for smooth interactions
-- **Modern Stack**: React 19, Vite 6, Tailwind CSS v4, TypeScript
+- **Multiple Chart Types**: Bar (horizontal, stacked, vertical), Line/Area, Pie, Donut, Radar, Scatter, and Bubble charts
+- **Dark/Light Theme**: Toggle between dark and light modes
+- **Responsive Design**: 12-column grid layout that adapts to different screen sizes
+- **Interactive Charts**: Tooltips and hover effects for data exploration
 
-## 📊 Chart Types
+## Tech Stack
 
-- **Bar Chart**: Horizontal bar charts with dual series comparison
-- **Line Chart**: Time-series line charts with multiple data series
-- **Area Chart**: Area charts with gradient fills
-- **Pie/Donut Chart**: Donut charts with center values and legends
-- **Radar Chart**: Spider/radar charts for multi-dimensional data
-- **Scatter Chart**: Bubble scatter plots with varying sizes
-- **Composed Chart**: Combined bar and line charts
+- React 19
+- TypeScript
+- Tailwind CSS v4
+- Recharts
+- Vite
+- Lucide React Icons
 
-## 🛠️ Tech Stack
-
-- **React 19** - UI library
-- **Vite 6** - Build tool and dev server
-- **Tailwind CSS v4** - Utility-first CSS framework
-- **Recharts** - Charting library
-- **TypeScript** - Type safety
-
-## 📦 Installation
+## Getting Started
 
 ```bash
 npm install
-```
-
-## 🏃 Development
-
-```bash
 npm run dev
 ```
 
-Visit `http://localhost:5173` to view the app in development mode.
-
-## 🏗️ Build
+## Build
 
 ```bash
 npm run build
 ```
 
-Generates optimized production build in the `dist/` directory.
-
-## 📁 Project Structure
+## Project Structure
 
 ```
 src/
 ├── components/
-│   ├── ChartCard.tsx           # Reusable card wrapper
-│   ├── BarChartComponent.tsx   # Horizontal bar chart
-│   ├── LineChartComponent.tsx  # Line chart
-│   ├── AreaChartComponent.tsx  # Area chart
-│   ├── DonutChartComponent.tsx # Donut/pie chart
-│   ├── RadarChartComponent.tsx # Radar chart
-│   ├── ScatterChartComponent.tsx # Scatter plot
-│   └── ComposedChartComponent.tsx # Bar + Line chart
-├── App.tsx                      # Main app component
-├── main.tsx                     # App entry point
-└── index.css                    # Global styles + design tokens
+│   ├── charts/          # Chart components
+│   └── ui/              # UI components (ChartCard, Legend)
+├── context/             # Theme context
+├── data/                # Sample chart data
+├── App.tsx              # Main dashboard
+└── main.tsx             # Entry point
 ```
 
-## 🎨 Design Tokens
+## Chart Types
 
-Color palette extracted from Figma:
-- Background: `#191C27`
-- Card: `#393D52`
-- Blue: `#6B7FEE`
-- Green: `#4ECDC4`
-- Orange: `#F2A365`
-
-## 🌐 Figma Source
-
-This project was converted from a Figma design: [Charts - Line chart / Bar chart / Pie chart / Donut / Radar / Scatter / Bubble / Radial](https://www.figma.com/design/96DCv4npJucpXV4leTmPZp/Charts---Line-chart-%5C-Bar-chart-%5C-Pie-chart-%5C-Donut-%5C-Radar-%5C-Scatter-cahrt-%5C-Buble-%5C-Radial--Community-)
-
-## 📄 License
-
-MIT
+1. **Horizontal Bar Chart** - Comparison of values across categories
+2. **Stacked Bar Chart** - Multiple series stacked for total comparison
+3. **Vertical Bar Chart** - Standard column chart with value labels
+4. **Bar + Line (Composed)** - Combined bar and area chart
+5. **Line/Area Chart** - Time series with gradient fills
+6. **Radar Chart** - Multi-dimensional data comparison
+7. **Pie Chart** - Part-to-whole relationship
+8. **Donut Chart** - Pie variant with center value display
+9. **Scatter Chart** - Correlation visualization
+10. **Bubble Chart** - Scatter with size dimension
