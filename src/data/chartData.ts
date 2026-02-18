@@ -110,3 +110,29 @@ export const bubbleData = [
   { x: 200, y: 180, z: 300, name: 'Illustrator' },
   { x: 240, y: 140, z: 220, name: 'AfterEffect' },
 ];
+
+// Small scatter data for the compact scatter chart
+export const smallScatterData = [
+  { x: 20, y: 60, name: 'Figma' },
+  { x: 40, y: 80, name: 'Sketch' },
+  { x: 60, y: 40, name: 'XD' },
+  { x: 80, y: 70, name: 'Photoshop' },
+  { x: 30, y: 30, name: 'Illustrator' },
+  { x: 70, y: 50, name: 'AfterEffect' },
+];
+
+// Diamond radar data (4-point radar)
+export const diamondRadarData = [
+  { subject: 'Figma', A: 80, B: 60, C: 90, fullMark: 100 },
+  { subject: 'Photoshop', A: 60, B: 80, C: 70, fullMark: 100 },
+  { subject: 'Sketch', A: 70, B: 90, C: 60, fullMark: 100 },
+  { subject: 'XD', A: 50, B: 70, C: 80, fullMark: 100 },
+];
+
+// Simple diamond radar data for smaller chart
+export const diamondRadarSimpleData = [
+  { subject: 'Figma', A: 85, B: 65, fullMark: 100 },
+  { subject: 'Photoshop', A: 70, B: 80, fullMark: 100 },
+  { subject: 'Sketch', A: 60, B: 75, fullMark: 100 },
+  { subject: 'XD', A: 55, B: 60, fullMark: 100 },
+];

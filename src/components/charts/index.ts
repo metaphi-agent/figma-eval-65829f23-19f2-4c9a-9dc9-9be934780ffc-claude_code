@@ -4,5 +4,7 @@ export { VerticalBarChart } from './VerticalBarChart';
 export { BarLineChart } from './BarLineChart';
 export { LineAreaChart } from './LineAreaChart';
 export { RadarChartComponent } from './RadarChartComponent';
+export { DiamondRadarChart } from './DiamondRadarChart';
 export { PieDonutChart } from './PieDonutChart';
 export { ScatterBubbleChart } from './ScatterBubbleChart';
+export { SmallScatterChart } from './SmallScatterChart';

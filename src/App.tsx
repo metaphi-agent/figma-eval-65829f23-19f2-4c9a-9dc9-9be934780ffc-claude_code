@@ -6,8 +6,10 @@ import {
   BarLineChart,
   LineAreaChart,
   RadarChartComponent,
+  DiamondRadarChart,
   PieDonutChart,
   ScatterBubbleChart,
+  SmallScatterChart,
 } from './components/charts';
 import {
   horizontalBarData,
@@ -16,11 +18,12 @@ import {
   barLineData,
   lineAreaData,
   radarData,
-  radarSimpleData,
   pieData,
   donutData,
   scatterData,
-  bubbleData,
+  smallScatterData,
+  diamondRadarData,
+  diamondRadarSimpleData,
 } from './data/chartData';
 import { Moon, Sun } from 'lucide-react';
 
@@ -29,7 +32,7 @@ function Dashboard() {
 
   return (
     <div
-      className="min-h-screen p-6 transition-colors duration-300"
+      className="min-h-screen p-4 md:p-6 transition-colors duration-300"
       style={{ backgroundColor: colors.background }}
     >
       {/* Header */}
@@ -42,7 +45,7 @@ function Dashboard() {
         </h1>
         <button
           onClick={toggleTheme}
-          className="p-2 rounded-lg transition-colors"
+          className="p-2 rounded-lg transition-colors hover:opacity-80"
           style={{
             backgroundColor: colors.card,
             color: colors.text,
@@ -53,121 +56,129 @@ function Dashboard() {
         </button>
       </div>
 
-      {/* Dashboard Grid */}
-      <div className="grid grid-cols-12 gap-6">
-        {/* Row 1 */}
-        <div className="col-span-12 lg:col-span-4 xl:col-span-3">
+      {/* Dashboard Grid - Matching Figma Layout */}
+      <div className="grid grid-cols-12 gap-4 md:gap-5">
+        {/* Row 1: Horizontal Bar | Stacked Bar | Bar&Line | Diamond Radar */}
+        <div className="col-span-12 md:col-span-3 lg:col-span-2 row-span-2">
           <HorizontalBarChart
             data={horizontalBarData}
             title="Bar"
-            className="h-[500px]"
+            className="h-[520px]"
           />
         </div>
 
-        <div className="col-span-12 lg:col-span-4 xl:col-span-5">
+        <div className="col-span-12 md:col-span-6 lg:col-span-4">
           <StackedBarChart
             data={stackedBarData}
             title="Bar"
-            className="h-[340px]"
+            className="h-[250px]"
           />
         </div>
 
-        <div className="col-span-12 lg:col-span-4 xl:col-span-4">
+        <div className="col-span-12 md:col-span-6 lg:col-span-4">
           <BarLineChart
             data={barLineData}
             title="Bar&Line"
-            className="h-[340px]"
+            className="h-[250px]"
           />
         </div>
 
-        {/* Row 2 - Radar and Line */}
-        <div className="col-span-12 lg:col-span-6 xl:col-span-4">
+        <div className="col-span-12 md:col-span-3 lg:col-span-2">
+          <DiamondRadarChart
+            data={diamondRadarData}
+            title="Radar"
+            showMultipleSeries={true}
+            className="h-[250px]"
+          />
+        </div>
+
+        {/* Row 2: Hexagon Radar | Line/Area | Diamond Radar */}
+        <div className="col-span-12 md:col-span-4 lg:col-span-4">
           <RadarChartComponent
             data={radarData}
             title="Radar"
-            className="h-[340px]"
+            className="h-[260px]"
           />
         </div>
 
-        <div className="col-span-12 lg:col-span-6 xl:col-span-5">
+        <div className="col-span-12 md:col-span-5 lg:col-span-4">
           <LineAreaChart
             data={lineAreaData}
             title="Line"
-            className="h-[340px]"
+            className="h-[260px]"
           />
         </div>
 
-        <div className="col-span-12 lg:col-span-4 xl:col-span-3">
-          <RadarChartComponent
-            data={radarSimpleData}
+        <div className="col-span-12 md:col-span-3 lg:col-span-2">
+          <DiamondRadarChart
+            data={diamondRadarSimpleData}
             title="Radar"
-            showSecondSeries={false}
-            className="h-[340px]"
+            showMultipleSeries={false}
+            className="h-[260px]"
           />
         </div>
 
-        {/* Row 3 - Pie, Scatter, Donut */}
-        <div className="col-span-12 sm:col-span-6 lg:col-span-3">
+        {/* Row 3: Pie | Donut (240) | Scatter | Donut (341) | Small Scatter */}
+        <div className="col-span-6 md:col-span-3 lg:col-span-2">
           <PieDonutChart
             data={pieData}
             title="Pie"
-            isDonut={false}
-            className="h-[340px]"
+            isDonut={true}
+            centerValue={121}
+            className="h-[260px]"
           />
         </div>
 
-        <div className="col-span-12 sm:col-span-6 lg:col-span-3">
+        <div className="col-span-6 md:col-span-3 lg:col-span-2">
           <PieDonutChart
             data={donutData}
             title="Pie"
             isDonut={true}
             centerValue={240}
-            className="h-[340px]"
+            className="h-[260px]"
           />
         </div>
 
-        <div className="col-span-12 lg:col-span-3">
+        <div className="col-span-12 md:col-span-3 lg:col-span-3">
           <ScatterBubbleChart
             data={scatterData}
             title="Scatter"
-            className="h-[340px]"
+            className="h-[260px]"
           />
         </div>
 
-        <div className="col-span-12 lg:col-span-3">
+        <div className="col-span-6 md:col-span-3 lg:col-span-3">
           <PieDonutChart
             data={donutData}
             title="Pie"
             isDonut={true}
             centerValue={341}
-            className="h-[340px]"
+            className="h-[260px]"
           />
         </div>
 
-        {/* Row 4 - Vertical Bars and Combined */}
-        <div className="col-span-12 lg:col-span-4">
+        <div className="col-span-6 md:col-span-3 lg:col-span-2">
+          <SmallScatterChart
+            data={smallScatterData}
+            title="Scatter"
+            className="h-[260px]"
+          />
+        </div>
+
+        {/* Row 4: Vertical Bar | Bar&Line (wide) */}
+        <div className="col-span-12 md:col-span-4 lg:col-span-4">
           <VerticalBarChart
             data={verticalBarData}
             title="Bar"
-            className="h-[340px]"
+            className="h-[280px]"
           />
         </div>
 
-        <div className="col-span-12 lg:col-span-8">
+        <div className="col-span-12 md:col-span-8 lg:col-span-8">
           <BarLineChart
             data={barLineData}
             title="Bar&Line"
-            className="h-[340px]"
-          />
-        </div>
-
-        {/* Row 5 - Additional scatter */}
-        <div className="col-span-12 lg:col-span-6">
-          <ScatterBubbleChart
-            data={bubbleData}
-            title="Scatter"
-            isBubble={true}
-            className="h-[340px]"
+            className="h-[280px]"
           />
         </div>
       </div>
